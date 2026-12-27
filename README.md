@@ -1,6 +1,8 @@
 # `go` — Fast Directory & URL Shortcut CLI for Windows PowerShell
 
-A lightweight, zero-dependency command-line bookmark manager for Windows PowerShell. Map short keywords to frequently used folders and URLs, jump between directories instantly, and open projects in VS Code or File Explorer from anywhere in your terminal.
+Ever wanted to **go** to a file location, URL you commonly visit but do not want to click a bunch? You can just **Go** there!
+
+Go is a lightweight, zero-dependency command-line bookmark manager for Windows PowerShell. Map short keywords to frequently used folders and URLs, jump between directories instantly, and open projects in VS Code or File Explorer from anywhere in your terminal.
 
 Built with a **Rust** core (`go-core.exe`) for instant lookups and config management, paired with a **PowerShell** wrapper (`go.ps1`) for native shell integration.
 
